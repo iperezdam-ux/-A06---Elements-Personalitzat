@@ -5,16 +5,21 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical">
 
-    <campalans.m8.customview2025.OddEvenEditText
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Entra un numero" />
+
+    <campalans.m8.customview2025.No0
         android:layout_width="match_parent"
         android:layout_height="100dp" />
 
-    <campalans.m8.customview2025.EmailValidatorView
+    <TextView
+        android:id="@+id/textView2"
         android:layout_width="match_parent"
-        android:layout_height="100dp"
-        app:textError="Email Incorrecte"
-        app:underlineErrorColor="@color/red"
-        app:underlineSuccessColor="@color/green" />
+        android:layout_height="wrap_content"
+        android:text="Entra un dni valid" />
 
     <campalans.m8.customview2025.DniValidatorView
         android:layout_width="match_parent"

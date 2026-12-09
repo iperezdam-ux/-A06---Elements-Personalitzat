@@ -26,20 +26,20 @@ class DniValidatorView(context: Context, attrs: AttributeSet) : RelativeLayout(c
     lateinit var CustomView: View
 
     init {
-        inflate(context, R.layout.password_validator, this)
+        inflate(context, R.layout.dni_validator, this)
 
         tvErrorCode = findViewById<TextView>(R.id.tvErrorCode)
-        etDni = findViewById<EditText>(R.id.etMail)
+        etDni = findViewById<EditText>(R.id.etDni)
 
         val attributes = context.obtainStyledAttributes(attrs, R.styleable.DniValidator)
         tvErrorCode.text = attributes.getString(R.styleable.DniValidator_errorText)
         errorColor = attributes.getColor(
             R.styleable.DniValidator_lineaErrorColor,
-            ContextCompat.getColor(context, R.color.green)
+            ContextCompat.getColor(context, R.color.red)
         )
         successColor = attributes.getColor(
             R.styleable.DniValidator_lineaValidColor,
-            ContextCompat.getColor(context, R.color.red)
+            ContextCompat.getColor(context, R.color.green)
         )
         attributes.recycle()
         etDni.addTextChangedListener(this)
