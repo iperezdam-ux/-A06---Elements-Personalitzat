@@ -28,7 +28,7 @@ class No0 : AppCompatEditText {
             override fun afterTextChanged(p0: Editable?) {
                 if(!p0.isNullOrEmpty()){
                     if(p0.last() != '0'){
-                        background.setColorFilter(ContextCompat.getColor(context, R.color.green), PorterDuff.Mode.SRC_IN)
+                        background.setColorFilter(ContextCompat.getColor(context, R.color.blue), PorterDuff.Mode.SRC_IN)
                     }else{
                         background.setColorFilter(ContextCompat.getColor(context, R.color.red), PorterDuff.Mode.SRC_IN)
                     }
